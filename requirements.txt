@@ -1,0 +1,19 @@
+# Entorno probado con Python 3.14.4 (Linux/WSL2). Instalar con: pip install -r requirements.txt
+astropy==8.0.3
+astroquery==0.4.12
+gaiadr3_zeropoint==0.1.0
+ipykernel==7.4.0
+jupyter==1.1.1
+Markdown==3.11.4
+matplotlib==3.11.2
+nbconvert==7.17.2
+nbformat==5.11.1
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+plotly==7.2.0
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+weasyprint==70.0

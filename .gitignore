@@ -1,0 +1,9 @@
+# Entorno virtual (se recrea con requirements.txt)
+entorno-gaia/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Archivos temporales del generador del PDF
+informe/ecuaciones/
+informe/informe_M6.html
+data/_upload_ids.xml
